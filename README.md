@@ -1,6 +1,6 @@
 <!-- Üst Dalgalı Banner (Koyu + Amber Tema) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:1f1606&height=190&section=header&text=Emircan%20Ucay&fontSize=52&fontColor=f59e0b&fontAlignY=38&desc=Founder%20of%20EUSoft%26Design%20%E2%80%A2%20Antalya,%20T%C3%BCrkiye&descAlignY=62&descColor=e5e7eb&animation=fadeIn" width="100%" alt="Emircan Ucay Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,100:1f1606&height=190&section=header&text=Emircan%20Ucay&fontSize=52&fontColor=f59e0b&fontAlignY=38&desc=Founder%20of%20EUSoft%26amp%3BDesign%20%E2%80%A2%20Antalya,%20T%C3%BCrkiye&descAlignY=62&descColor=e5e7eb&animation=fadeIn" width="100%" alt="Emircan Ucay Header" />
 </div>
 
 <!-- Hareketli Terminal Satırı -->
